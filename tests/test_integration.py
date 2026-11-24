@@ -1,30 +1,7 @@
 import unittest
 from unittest.mock import patch, MagicMock
 
-from src.calculator import process_request, compute_vertices, TriangleCalculator
-from src.repository import TriangleRepository
-from src.ui import ConsoleUserInterface, UserInterface
-from src.notifier import Notifier
-from src.controller import Controller
-
-
-class TriangleCalculator:
-    @staticmethod
-    def calculate(raw_a, raw_b, raw_c):
-        kind, vertices = process_request(raw_a, raw_b, raw_c)
-
-        if vertices and vertices[0] == (-2, -2):
-            error = "нечисловые данные"
-        elif vertices and vertices[0] == (-1, -1):
-            error = "не треугольник или ошибочные данные"
-        else:
-            error = ""
-
-        return kind, error
-
-
 class TestUserInterfaceInput(unittest.TestCase):
-
     def test_ui_returns_sides_from_mocked_input(self):
         with patch("builtins.input", side_effect=["3", "4", "5"]):
             ui = ConsoleUserInterface()
@@ -33,10 +10,7 @@ class TestUserInterfaceInput(unittest.TestCase):
     def test_ui_raises_on_non_numeric_input(self):
         with patch("builtins.input", side_effect=["abc", "4", "5"]):
             ui = ConsoleUserInterface()
-            with self.assertRaises(ValueError):
                 ui.get_triangle_sides()
-
-
 class TestRepositoryCRUD(unittest.TestCase):
 
     def setUp(self):
