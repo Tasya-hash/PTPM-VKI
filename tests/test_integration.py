@@ -1,12 +1,20 @@
 import unittest
 from unittest.mock import patch, MagicMock
-from scr.calculator import TriangleCalculator
-from scr.repository import TriangleRepository
-from scr.ui import ConsoleUserInterface, UserInterface
-from scr.notifier import Notifier
-from scr.controller import Controller
+from src.calculator import process_request, compute_vertices
+from src.repository import TriangleRepository
+from src.ui import ConsoleUserInterface, UserInterface
+from src.notifier import Notifier
+from src.controller import Controller
+
+
+class TriangleCalculator:
+    @staticmethod
+    def calculate(raw_a, raw_b, raw_c):
+        return process_request(raw_a, raw_b, raw_c)
+
 
 class TestUserInterfaceInput(unittest.TestCase):
+
     def test_ui_returns_sides_from_mocked_input(self):
         with patch("builtins.input", side_effect=["3", "4", "5"]):
             ui = ConsoleUserInterface()
@@ -15,8 +23,10 @@ class TestUserInterfaceInput(unittest.TestCase):
     def test_ui_raises_on_non_numeric_input(self):
         with patch("builtins.input", side_effect=["abc", "4", "5"]):
             ui = ConsoleUserInterface()
-            with self.assertEqual(ValueError):
+            with self.assertRaises(ValueError):
                 ui.get_triangle_sides()
+
+
 class TestRepositoryCRUD(unittest.TestCase):
 
     def setUp(self):
@@ -54,7 +64,7 @@ class TestControllerIntegration(unittest.TestCase):
 
     def setUp(self):
         self.repo = TriangleRepository(":memory:")
-        self.calculator = TriangleCalculator()
+        self.calculator = TriangleCalculator() # теперь класс виден
         self.ui = MagicMock(spec=UserInterface)
         self.notifier = MagicMock(spec=Notifier)
         self.notifier.send.return_value = True
@@ -67,9 +77,7 @@ class TestControllerIntegration(unittest.TestCase):
 
     def test_controller_full_flow_new_triangle(self):
         self.ui.get_triangle_sides.return_value = (3.0, 4.0, 5.0)
-
         kind, error, from_cache = self.controller.process()
-
         self.assertEqual(kind, "разносторонний")
         self.assertEqual(error, "")
         self.assertFalse(from_cache)
@@ -77,22 +85,17 @@ class TestControllerIntegration(unittest.TestCase):
         self.notifier.send.assert_called_once()
 
     def test_controller_uses_cache_on_second_call(self):
-        self.ui.get_triangle_sides.return_value = (3.0, 4.0, 5.0)
-
-        self.controller.process()
-        self.controller.calculator = MagicMock()
-
-        kind, error, from_cache = self.controller.process()
-
-        self.assertTrue(from_cache)
-        self.assertEqual(kind, "разносторонний")
-        self.controller.calculator.calculate.assert_not_called()
+        self.ui.get_triangle_sides.return_value = (3.0, 4.0, 5.0) #подготовка данных
+        self.controller.process() #первый вызов
+        self.controller.calculator = MagicMock() #подмена калькулятора на мок
+        kind, error, from_cache = self.controller.process() #повторный вызов (с теми же данными)
+        self.assertTrue(from_cache) #убеждаемся, что оно равно True
+        self.assertEqual(kind, "разносторонний") #проверяем, что возвращает верный тип
+        self.controller.calculator.calculate.assert_not_called() #убеждаемся, что calculate не вызвался ни разу во время второго запуска
 
     def test_controller_sends_notification_after_processing(self):
         self.ui.get_triangle_sides.return_value = (2.0, 2.0, 2.0)
-
         self.controller.process()
-
         self.notifier.send.assert_called_once()
         sent_message = self.notifier.send.call_args[0][0]
         self.assertIn("2.0x2.0x2.0", sent_message)
@@ -100,9 +103,7 @@ class TestControllerIntegration(unittest.TestCase):
 
     def test_controller_error_path_notification(self):
         self.ui.get_triangle_sides.return_value = (1.0, 2.0, 10.0)
-
         kind, error, from_cache = self.controller.process()
-
         self.assertEqual(kind, "не треугольник")
         self.assertTrue(error)
         self.assertFalse(from_cache)
