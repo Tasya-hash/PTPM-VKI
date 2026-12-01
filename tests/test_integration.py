@@ -1,10 +1,10 @@
 import unittest
 from unittest.mock import patch, MagicMock
-from scr.calculator import TriangleCalculator
-from scr.repository import TriangleRepository
-from scr.ui import ConsoleUserInterface, UserInterface
-from scr.notifier import Notifier
-from scr.controller import Controller
+from src.repository import TriangleRepository
+from src.ui import ConsoleUserInterface, UserInterface
+from src.notifier import Notifier
+from src.controller import Controller
+from src.calculator import process_request, compute_vertices, TriangleCalculator
 
 class TestUserInterfaceInput(unittest.TestCase):
     def test_ui_returns_sides_from_mocked_input(self):
@@ -15,7 +15,7 @@ class TestUserInterfaceInput(unittest.TestCase):
     def test_ui_raises_on_non_numeric_input(self):
         with patch("builtins.input", side_effect=["abc", "4", "5"]):
             ui = ConsoleUserInterface()
-            with self.assertEqual(ValueError):
+            with self.assertRaises(ValueError):
                 ui.get_triangle_sides()
 class TestRepositoryCRUD(unittest.TestCase):
 

@@ -109,7 +109,7 @@ def process_request(raw_a: str, raw_b: str, raw_c: str):
     except Exception:
         logging.exception("Ошибка при расчете координат:")
         return kind
-    return kind, vertices
+    return kind, []
 
 class TriangleCalculator:
     @staticmethod
@@ -121,6 +121,7 @@ class TriangleCalculator:
             error = "не треугольник или ошибочные данные"
         else:
             error = ""
+        return kind, error
 
 def Main():
     logging.info("Старт обработки запроса")

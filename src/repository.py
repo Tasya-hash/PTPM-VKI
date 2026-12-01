@@ -12,6 +12,16 @@ class TriangleRepository:
 
     def _init_db(self):
         self.conn = sqlite3.connect(self.db_path)
+        self.conn.execute("""
+            CREATE TABLE IF NOT EXISTS triangles (
+                side1 REAL NOT NULL,
+                side2 REAL NOT NULL,
+                side3 REAL NOT NULL,
+                kind TEXT NOT NULL,
+                error TEXT NOT NULL DEFAULT '',
+                PRIMARY KEY (side1, side2, side3)
+            )
+        """)
         self.conn.commit()
         logger.debug(f"БД инициализирована: {self.db_path}")
 
