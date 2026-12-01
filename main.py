@@ -50,6 +50,5 @@ def Main():
     finally:
         logging.info("Завершение работы приложения")
 
-
 if __name__ == "__main__":
     Main()

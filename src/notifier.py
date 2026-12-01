@@ -3,7 +3,6 @@ from abc import ABC, abstractmethod
 
 logger = logging.getLogger(__name__)
 
-
 class Notifier(ABC):
     @abstractmethod
     def send(self, message: str) -> bool:

@@ -2,7 +2,6 @@ import logging
 import sys
 import math
 import os
-from datetime import datetime
 
 LOG_DIR = "logs"
 os.makedirs(LOG_DIR, exist_ok=True)
@@ -116,15 +115,12 @@ class TriangleCalculator:
     @staticmethod
     def calculate(raw_a, raw_b, raw_c):
         kind, vertices = process_request(raw_a, raw_b, raw_c)
-
         if vertices and vertices[0] == (-2, -2):
             error = "нечисловые данные"
         elif vertices and vertices[0] == (-1, -1):
             error = "не треугольник или ошибочные данные"
         else:
             error = ""
-
-        return kind, error
 
 def Main():
     logging.info("Старт обработки запроса")

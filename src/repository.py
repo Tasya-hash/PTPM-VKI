@@ -12,7 +12,6 @@ class TriangleRepository:
 
     def _init_db(self):
         self.conn = sqlite3.connect(self.db_path)
-        self.conn.execute()
         self.conn.commit()
         logger.debug(f"БД инициализирована: {self.db_path}")
 
