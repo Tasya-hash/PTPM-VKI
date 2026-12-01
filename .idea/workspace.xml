@@ -4,17 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4cad9c9b-7414-4037-95f8-af11ec9aa779" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_11_11_2026_9_03_[Changes]/shelved.patch" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_11_11_2026_9_03_[Changes]1/shelved.patch" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_11_11_2026_9_03__Changes_.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/calculator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/controller.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/notifier.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scr/ui.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_integration.py" afterDir="false" />
+    <list default="true" id="4cad9c9b-7414-4037-95f8-af11ec9aa779" name="Changes" comment="All done! :)">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_integration.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_integration.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,9 +28,80 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Tasya-hash"
+  }
 }]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Tasya-hash/PTPM-VKI.git",
+    "accountId": "2955b81a-ec6a-4a3c-987c-b08b3399827d"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000210978880392" />
+      <entry key="MS500" value="1.4026708827706345" />
+      <entry key="S2" value="3.376726330829122" />
+      <entry key="S5" value="5.308853094901934" />
+      <entry key="S10" value="6.9021740913463665" />
+      <entry key="S30" value="8.713404022739965" />
+      <entry key="S60" value="9.31708335153337" />
+      <entry key="M2" value="9.647920457480536" />
+      <entry key="M5" value="9.856521114305165" />
+      <entry key="M10" value="9.92781093836438" />
+      <entry key="M15" value="9.95177340826464" />
+      <entry key="M30" value="9.97583626898293" />
+      <entry key="H1" value="9.987905495643497" />
+      <entry key="H2" value="9.993949584344014" />
+      <entry key="H4" value="9.99697400083134" />
+      <entry key="D1" value="9.999495556856779" />
+      <entry key="W1" value="9.99992793400069" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9076670046522067" />
+      <entry key="MS500" value="1.3207188483715933" />
+      <entry key="S2" value="3.1252301055089076" />
+      <entry key="S5" value="5.06934376341313" />
+      <entry key="S10" value="6.717990660999835" />
+      <entry key="S30" value="8.62618456403289" />
+      <entry key="S60" value="9.269050521208188" />
+      <entry key="M2" value="9.622681523111929" />
+      <entry key="M5" value="9.846115777974228" />
+      <entry key="M10" value="9.922555216425746" />
+      <entry key="M15" value="9.948257695881614" />
+      <entry key="M30" value="9.974072436675105" />
+      <entry key="H1" value="9.98702208033171" />
+      <entry key="H2" value="9.993507501255639" />
+      <entry key="H4" value="9.99675286534854" />
+      <entry key="D1" value="9.99945868788911" />
+      <entry key="W1" value="9.999922666685533" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="3LwQkWLT7HMtw3lBsM2WQRrOaDo" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -53,13 +116,19 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "Lab__3"
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "Lab__3",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-1f77c24022e5-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.26830.99" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -72,6 +141,9 @@
       <updated>1794362794928</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
