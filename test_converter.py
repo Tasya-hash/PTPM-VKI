@@ -1,9 +1,20 @@
 import unittest
 from converter import Converter
 
+
 class TestConverter(unittest.TestCase):
     def test_upper_boundary_100_7(self):
         self.assertEqual(Converter.do(100.7), 1000)
+
+    def test_1(self):
+        self.assertEqual(Converter.do(-100), -2000)
+
+    def test_2(self):
+        self.assertEqual(Converter.do(100), 100)
+    def test_3(self):
+        with self.assertRaises(ValueError):
+            Converter.do(0)
+
 
     def test_just_above_upper_boundary(self):
         self.assertEqual(Converter.do(100.8), 1000)
