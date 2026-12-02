@@ -4,177 +4,97 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4cad9c9b-7414-4037-95f8-af11ec9aa779" name="Changes" comment="All done! :)">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scr/repository.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/calculator.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/calculator.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_integration.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_integration.py" afterDir="false" />
+    <list default="true" id="ea115369-788c-4691-a3be-c25f06f78d00" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Python Script" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="Lab_2" />
+        <entry key="$PROJECT_DIR$" value="Lab_4" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;Tasya-hash&quot;
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Tasya-hash"
   }
-}</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Tasya-hash/PTPM-VKI.git&quot;,
-    &quot;accountId&quot;: &quot;2955b81a-ec6a-4a3c-987c-b08b3399827d&quot;
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Tasya-hash/PTPM-VKI.git",
+    "accountId": "6defc55b-2476-430c-9f96-3a8870a2212e"
   }
-}</component>
-  <component name="NextEditCompletionFeaturesState">
-    <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000002673023556" />
-      <entry key="S60" value="1.0013423907943044" />
-      <entry key="M2" value="1.116258461458751" />
-      <entry key="M5" value="2.7682101877737395" />
-      <entry key="M10" value="5.405240918624886" />
-      <entry key="M15" value="6.97503010438204" />
-      <entry key="M30" value="9.106172343511977" />
-      <entry key="H1" value="10.442606158576657" />
-      <entry key="H2" value="11.191525994724252" />
-      <entry key="H4" value="11.588030624099996" />
-      <entry key="D1" value="11.930239132499564" />
-      <entry key="W1" value="11.990006902972285" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.178017822723389E-100" />
-      <entry key="S5" value="1.9078688292389114E-40" />
-      <entry key="S10" value="2.5937158843739026E-20" />
-      <entry key="S30" value="7.343840297467603E-7" />
-      <entry key="S60" value="0.001710501552993063" />
-      <entry key="M2" value="0.08267492994747783" />
-      <entry key="M5" value="0.8474872308932783" />
-      <entry key="M10" value="1.8411443755682266" />
-      <entry key="M15" value="2.38456932827504" />
-      <entry key="M30" value="3.088403258774344" />
-      <entry key="H1" value="3.514768731105967" />
-      <entry key="H2" value="3.749542771793274" />
-      <entry key="H4" value="3.872747092163072" />
-      <entry key="D1" value="3.9785044371237075" />
-      <entry key="W1" value="3.996922108875483" />
-    </decayedSelected>
-    <decayedShown>
-      <entry key="MS100" value="0.3142533436304571" />
-      <entry key="MS500" value="0.7933338431911429" />
-      <entry key="S2" value="0.9437652783434454" />
-      <entry key="S5" value="0.9771148150990459" />
-      <entry key="S10" value="0.9884911810932082" />
-      <entry key="S30" value="0.9961498979754647" />
-      <entry key="S60" value="1.0010992972001684" />
-      <entry key="M2" value="1.1971950578133246" />
-      <entry key="M5" value="3.6115072869517677" />
-      <entry key="M10" value="7.24175173451388" />
-      <entry key="M15" value="9.355538318364403" />
-      <entry key="M30" value="12.191897657073882" />
-      <entry key="H1" value="13.955835683205157" />
-      <entry key="H2" value="14.940243440194976" />
-      <entry key="H4" value="15.460350352344463" />
-      <entry key="D1" value="15.908670232088983" />
-      <entry key="W1" value="15.986918482464405" />
-    </decayedShown>
-  </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 5
-}</component>
-  <component name="ProjectId" id="3LwQkWLT7HMtw3lBsM2WQRrOaDo" />
-  <component name="ProjectLevelVcsManager">
-    <ConfirmationsSetting value="2" id="Add" />
-  </component>
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3MtvYAKzK48GnkgxKXxxRoMFC4b" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests in test_integration.py.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "Lab__3",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "git-widget-placeholder": "Lab__3"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="Python tests for tests.test_integration.TestControllerIntegration.test_controller_uses_cache_on_second_call" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PTPM-VKI" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_integration.TestControllerIntegration.test_controller_uses_cache_on_second_call&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for tests.test_integration.TestControllerIntegration.test_controller_uses_cache_on_second_call" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+        <option value="bundled-python-sdk-1f77c24022e5-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.26830.99" />
       </set>
     </attachedChunks>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="4cad9c9b-7414-4037-95f8-af11ec9aa779" name="Changes" comment="" />
-      <created>1794362794928</created>
+      <changelist id="ea115369-788c-4691-a3be-c25f06f78d00" name="Changes" comment="" />
+      <created>1796182724076</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1794362794928</updated>
+      <updated>1796182724076</updated>
     </task>
-    <task id="LOCAL-00001" summary="All done! :)">
-      <option name="closed" value="true" />
-      <created>1796128633692</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1796128633692</updated>
-    </task>
-    <option name="localTasksCounter" value="2" />
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
       <map>
         <entry key="MAIN">
           <value>
-            <State>
-              <option name="FILTERS">
-                <map>
-                  <entry key="branch">
-                    <value>
-                      <list>
-                        <option value="Lab_3" />
-                      </list>
-                    </value>
-                  </entry>
-                </map>
-              </option>
-            </State>
+            <State />
           </value>
         </entry>
       </map>
