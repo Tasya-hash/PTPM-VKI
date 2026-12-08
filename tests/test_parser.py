@@ -24,7 +24,7 @@ class TestForumParser(unittest.TestCase):
         first = data[0]
         self.assertEqual(first["name"], "alice")
         self.assertIn("<b>мир</b>", first["message"])
-        # HTML-сущности декодированы, теги сохранены
+        #  html-сущности декодированы, теги сохранены
         self.assertIn("&", data[1]["message"])
         self.assertIn("<i>курсива</i>", data[1]["message"])
 
