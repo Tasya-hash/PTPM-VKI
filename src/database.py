@@ -41,7 +41,7 @@ class DatabaseRepository:
         if len(message) > MAX_MESSAGE_LEN:
             raise ValueError(f"Сообщение длиннее {MAX_MESSAGE_LEN} символов")
 
-    # crud
+    # crud (create-read-update-delete)
     def get_by_id(self, comment_id: int) -> Optional[Dict]:
         cur = self.connection.execute(
             "SELECT id, name, message FROM comments WHERE id = ?", (comment_id,)

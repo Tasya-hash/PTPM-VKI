@@ -13,7 +13,7 @@ DEFAULT_HEADERS = {
 
 
 class ForumParser:
-    #Извлекает комментарии со страницы форума.
+    # извлекает комментарии со страницы форума.
 
 
     def __init__(self, headers: dict | None = None, timeout: int = 10):
