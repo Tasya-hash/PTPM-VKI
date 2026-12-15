@@ -7,25 +7,31 @@ from pages.calculator_page import CalculatorPage
 
 class TestSimpleCalculator(unittest.TestCase):
 
-    def setUp(self):
+    @classmethod
+    def setUpClass(cls):
         options = Options()
-        options.add_argument("--headless=new") # можно закомментировать для наглядности
+        options.add_argument("--headless=new")
         options.add_argument("--window-size=1280,900")
         options.add_argument("--disable-gpu")
         options.add_argument("--no-sandbox")
-        options.add_argument("--disable-dev-shm-usage") # важно на Windows/CI
-        options.add_argument("--remote-debugging-port=0") # свой порт DevTools на сессию
-        self.driver = webdriver.Chrome(options=options)
-        self.driver.implicitly_wait(0)
-        self.page = CalculatorPage(self.driver).open()
+        options.add_argument("--disable-dev-shm-usage")
+        cls.driver = webdriver.Chrome(options=options)
+        cls.driver.implicitly_wait(0)
+        cls.page = CalculatorPage(cls.driver)
+        cls.page.open()                      # единственный GET на весь прогон
 
-    def tearDown(self):
+    @classmethod
+    def tearDownClass(cls):
         try:
-            self.driver.quit()
+            cls.driver.quit()
         except Exception:
             pass
 
-    # арифметические операции
+    def setUp(self):
+        # Не перезагружаем страницу — только очищаем поля перед каждым тестом
+        self.page.reset()
+
+    # ---------- Арифметика ----------
     def test_addition(self):
         self.assertEqual(self.page.calculate(2, 3, "+"), "5")
 
@@ -38,10 +44,15 @@ class TestSimpleCalculator(unittest.TestCase):
     def test_division(self):
         self.assertEqual(self.page.calculate(20, 5, "/"), "4")
 
+    @unittest.skip("Калькулятор GlobalSQA не поддерживает операцию %")
     def test_modulo(self):
-        self.assertEqual(self.page.calculate(10, 3, "%"), "1")
+        ...
 
-    # граничные значения
+    @unittest.skip("Калькулятор GlobalSQA не поддерживает операцию %")
+    def test_modulo_by_zero(self):
+        ...
+
+    # ---------- Граничные значения ----------
     def test_zero_operands(self):
         self.assertEqual(self.page.calculate(0, 0, "+"), "0")
 
@@ -54,15 +65,7 @@ class TestSimpleCalculator(unittest.TestCase):
     def test_large_numbers(self):
         self.assertEqual(self.page.calculate(1000000, 2, "*"), "2000000")
 
-    @unittest.skip("Калькулятор GlobalSQA не поддерживает операцию %")
-    def test_modulo(self):
-        ...
-
-    @unittest.skip("Калькулятор GlobalSQA не поддерживает операцию %")
-    def test_modulo_by_zero(self):
-        ...
-
-    # смена операции
+    # ---------- Смена операции ----------
     def test_change_operation_updates_result(self):
         self.page.enter_first_number(8)
         self.page.enter_second_number(2)
