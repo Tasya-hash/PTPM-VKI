@@ -3,7 +3,7 @@ from selenium.webdriver.support.ui import Select
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-
+#без ВПН не работает!!!
 class CalculatorPage:
     URL = "https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/"
 
