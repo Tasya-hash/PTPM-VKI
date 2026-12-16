@@ -1,9 +1,10 @@
-from selenium.webdriver.common.by import By
+from selenium.webdriver.common.by import By # поиск элементов
 from selenium.webdriver.support.ui import Select
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+# selenium позволяет автоматизировать работу веб-браузеров и поддерживать эту автоматизацию
 
-#без ВПН не работает!!!
+# без ВПН не работает!!!
 class CalculatorPage:
     URL = "https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/"
 
@@ -22,24 +23,24 @@ class CalculatorPage:
         self.wait = WebDriverWait(driver, timeout)
 
     def open(self):
-        """Открывает страницу. Ретраи не нужны: драйвер один на прогон."""
+        # открывает страницу. ретраи не нужны: драйвер один на прогон
         self.driver.get(self.URL)
         self.wait.until(lambda d: d.execute_script(
-            "return document.readyState") == "complete")
-        self.wait.until(lambda d: len(d.find_elements(By.TAG_NAME, "input")) >= 2)
-        return self
+            "return document.readyState") == "complete") # ждет прогржения страницы "готов к работе"
+        self.wait.until(lambda d: len(d.find_elements(By.TAG_NAME, "input")) >= 2) #пока не прогрузится хотя бы 2 элемента
+        return self # для цепочки вызовов
 
     def reset(self):
-        """Сброс состояния калькулятора без перезагрузки страницы."""
+        # сброс состояния калькулятора без перезагрузки страницы
         self.driver.refresh()
         self.wait.until(lambda d: len(d.find_elements(By.TAG_NAME, "input")) >= 2)
         return self
 
     def _find(self, locator, fallback=None):
         try:
-            return self.wait.until(EC.element_to_be_clickable(locator))
+            return self.wait.until(EC.element_to_be_clickable(locator)) # ждет когда станет кликабельным
         except Exception:
-            if fallback:
+            if fallback: # пробует искать запасной элемент
                 return self.wait.until(EC.element_to_be_clickable(fallback))
             raise
 

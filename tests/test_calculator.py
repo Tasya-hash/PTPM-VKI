@@ -7,7 +7,7 @@ from pages.calculator_page import CalculatorPage
 
 class TestSimpleCalculator(unittest.TestCase):
 
-    @classmethod
+    @classmethod # функцию в метод класса
     def setUpClass(cls):
         options = Options()
         options.add_argument("--headless=new")
@@ -18,7 +18,7 @@ class TestSimpleCalculator(unittest.TestCase):
         cls.driver = webdriver.Chrome(options=options)
         cls.driver.implicitly_wait(0)
         cls.page = CalculatorPage(cls.driver)
-        cls.page.open()                      # единственный GET на весь прогон
+        cls.page.open() # единственный GET на весь прогон
 
     @classmethod
     def tearDownClass(cls):
@@ -28,10 +28,10 @@ class TestSimpleCalculator(unittest.TestCase):
             pass
 
     def setUp(self):
-        # Не перезагружаем страницу — только очищаем поля перед каждым тестом
+        # очищаем поля перед каждым тестом
         self.page.reset()
 
-    # ---------- Арифметика ----------
+    # арифметика
     def test_addition(self):
         self.assertEqual(self.page.calculate(2, 3, "+"), "5")
 
@@ -52,7 +52,7 @@ class TestSimpleCalculator(unittest.TestCase):
     def test_modulo_by_zero(self):
         ...
 
-    # ---------- Граничные значения ----------
+    # граничные значения
     def test_zero_operands(self):
         self.assertEqual(self.page.calculate(0, 0, "+"), "0")
 
@@ -65,7 +65,7 @@ class TestSimpleCalculator(unittest.TestCase):
     def test_large_numbers(self):
         self.assertEqual(self.page.calculate(1000000, 2, "*"), "2000000")
 
-    # ---------- Смена операции ----------
+    # смена операции
     def test_change_operation_updates_result(self):
         self.page.enter_first_number(8)
         self.page.enter_second_number(2)
