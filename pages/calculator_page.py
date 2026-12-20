@@ -3,6 +3,7 @@ from selenium.webdriver.support.ui import Select
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 # selenium позволяет автоматизировать работу веб-браузеров и поддерживать эту автоматизацию
+#Page Object Model («объектная модель страницы»)
 
 # без ВПН не работает!!!
 class CalculatorPage:
@@ -44,6 +45,7 @@ class CalculatorPage:
                 return self.wait.until(EC.element_to_be_clickable(fallback))
             raise
 
+    #value - значение
     def _set_value(self, locator, value, fallback=None):
         element = self._find(locator, fallback)
         element.clear()
@@ -57,7 +59,7 @@ class CalculatorPage:
                 el = self.wait.until(EC.visibility_of_element_located(fallback))
             else:
                 raise
-        return (el.text or "").strip()
+        return (el.text or "").strip() #strip - удаление пробелов
 
     def enter_first_number(self, number):
         self._set_value(self._FIRST_INPUT, number, self._FIRST_INPUT_FALLBACK)

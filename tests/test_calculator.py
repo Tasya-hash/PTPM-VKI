@@ -9,7 +9,7 @@ class TestSimpleCalculator(unittest.TestCase):
 
     @classmethod # функцию в метод класса
     def setUpClass(cls):
-        options = Options()
+        options = Options() #options - параметры
         options.add_argument("--headless=new")
         options.add_argument("--window-size=1280,900")
         options.add_argument("--disable-gpu")
